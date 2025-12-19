@@ -1,0 +1,55 @@
+{
+  "name": "owasp-wstg-v42-assistant",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Công cụ hỗ trợ kiểm thử bảo mật web theo chuẩn OWASP WSTG v4.2 với AI Assistant",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "tsc --noEmit",
+    "clean": "rm -rf dist node_modules/.vite"
+  },
+  "dependencies": {
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
+    "@google/genai": "^1.33.0",
+    "lucide-react": "^0.560.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.0",
+    "@testing-library/react": "^16.0.0",
+    "@types/node": "^22.14.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "autoprefixer": "^10.4.23",
+    "jsdom": "^25.0.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.18",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0",
+    "vitest": "^2.1.0"
+  },
+  "keywords": [
+    "owasp",
+    "wstg",
+    "pentest",
+    "security",
+    "web-security",
+    "penetration-testing",
+    "vulnerability-assessment"
+  ],
+  "author": "OWASP WSTG Assistant",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

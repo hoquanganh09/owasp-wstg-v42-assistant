@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
+  <title>OWASP WSTG v4.2 Assistant | Công cụ hỗ trợ Pentest theo chuẩn OWASP</title>
+  <meta name="description"
+    content="Công cụ hỗ trợ kiểm thử bảo mật web theo chuẩn OWASP Web Security Testing Guide v4.2. Quản lý dự án pentest, AI chatbot bảo mật, và tạo báo cáo tự động." />
+  <meta name="keywords"
+    content="OWASP, WSTG, Pentest, Web Security, Bảo mật, Kiểm thử xâm nhập, Penetration Testing, Security Testing" />
+  <meta name="author" content="OWASP WSTG Assistant" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="OWASP WSTG v4.2 Assistant" />
+  <meta property="og:description"
+    content="Công cụ hỗ trợ kiểm thử bảo mật web theo chuẩn OWASP WSTG v4.2 với AI chatbot thông minh." />
+  <meta property="og:image" content="/og-image.png" />
+  <meta property="og:url" content="https://owasp-wstg-assistant.vercel.app/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="OWASP WSTG v4.2 Assistant" />
+  <meta name="twitter:description" content="Công cụ hỗ trợ kiểm thử bảo mật web theo chuẩn OWASP WSTG v4.2" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔒</text></svg>" />
+
+  <!-- Theme Color -->
+  <meta name="theme-color" content="#4f46e5" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom Styles (includes Tailwind via PostCSS) -->
+  <link rel="stylesheet" href="/index.css">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Custom scrollbar for better aesthetics */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.560.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.33.0"
+  }
+}
+</script>
+</head>
+
+<body class="bg-slate-50 text-slate-900 antialiased">
+  <!-- Loading placeholder -->
+  <div id="root">
+    <div
+      style="display: flex; align-items: center; justify-content: center; height: 100vh; flex-direction: column; gap: 16px;">
+      <div
+        style="width: 48px; height: 48px; border: 4px solid #e2e8f0; border-top-color: #4f46e5; border-radius: 50%; animation: spin 1s linear infinite;">
+      </div>
+      <p style="color: #64748b; font-size: 14px;">Đang tải OWASP WSTG Assistant...</p>
+    </div>
+    <style>
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
